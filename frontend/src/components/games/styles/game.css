@@ -1,0 +1,35 @@
+.game-container {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, #89cff0, #ffffff);
+    position: relative;
+    overflow: hidden;
+    font-family: "Comic Sans MS", cursive;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.5rem;
+    color: #333;
+    padding-top: 10px;
+}
+
+.game-area {
+    position: relative;
+    width: 100%;
+    height: 90%;
+    overflow: hidden;
+}
+
+.balloon {
+    position: absolute;
+    border-radius: 50% 50% 45% 45%;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.balloon:hover {
+    transform: scale(1.1);
+}
